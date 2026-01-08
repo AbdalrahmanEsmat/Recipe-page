@@ -1,0 +1,175 @@
+/* 
+font sizes
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98 
+*/
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: var(--Stone-100);
+  font-family: Outfit;
+}
+
+.container {
+  width: 50%;
+  padding: 3rem;
+  background-color: var(--White);
+  margin: 7.5rem auto;
+  border-radius: 12px;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  margin: 2.2rem 0;
+  font-size: 4rem;
+}
+
+.info {
+  color: var(--Stone-600);
+  font-size: 1.6rem;
+}
+
+h1,
+h2 {
+  font-family: Young Serif;
+  font-weight: 400;
+}
+
+img {
+  width: 100%;
+  border-radius: 7px;
+}
+
+h2 {
+  color: var(--Brown-800);
+  margin-bottom: 1rem;
+  font-size: 2.3rem;
+}
+
+section {
+  padding: 1.5rem 0;
+}
+
+.preparation {
+  background-color: var(--Rose-50);
+  padding: 1.7rem;
+  border-radius: 7px;
+}
+
+.preparation h2 {
+  color: var(--Rose-800);
+  font-family: Outfit;
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+.preparation ul li span,
+.ingredients ul li span {
+  padding-left: 5px;
+}
+
+li::marker {
+  margin-right: 40px; /* space after the bullet */
+}
+
+.preparation ul span,
+.instructions ol span {
+  font-weight: bold;
+}
+
+.ingredients,
+.instructions {
+  border-bottom: 0.5px solid rgba(128, 128, 128, 0.2);
+}
+
+ol {
+  padding-left: 11px;
+}
+
+ol li {
+  padding-left: 7px;
+}
+
+.nutrition p {
+  margin-bottom: 0.5rem;
+}
+
+.nutrition li {
+  border-bottom: 0.5px solid rgba(128, 128, 128, 0.2);
+  list-style: none;
+  margin-bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 0.7rem 2rem;
+}
+
+.nutrition li:last-of-type {
+  border-bottom: 0;
+}
+
+.nutrition li span:last-of-type {
+  color: var(--Brown-800);
+  font-weight: bold;
+}
+
+ul {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+li {
+  color: var(--Stone-600);
+  margin-bottom: 0.5rem;
+  font-size: 1.6rem;
+}
+
+li::marker {
+  color: var(--Brown-800);
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+  main {
+    padding: 3rem;
+  }
+  header p,
+  header h1 {
+    padding: 0 3rem;
+  }
+}
+
+@media (max-width: 375px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  li {
+    font-size: 1.2rem;
+  }
+}
